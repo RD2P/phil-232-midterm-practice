@@ -1,0 +1,1025 @@
+[
+    {
+        "topic": "Privacy I",
+        "questions": [
+            {
+                "question": "What are the three aspects of privacy discussed in the lecture?",
+                "answer": "Freedom from intrusion, control of personal information, freedom from surveillance"
+            },
+            {
+                "question": "What is 'dataveillance'?",
+                "answer": "The use of data collection and analysis for surveillance"
+            },
+            {
+                "question": "Name three intentional privacy threats.",
+                "answer": "Institutional use of personal information, insider misuse, theft of information"
+            },
+            {
+                "question": "Name two unintentional privacy threats.",
+                "answer": "Inadvertent information leakage and user carelessness/ignorance"
+            },
+            {
+                "question": "What is de facto privacy protection?",
+                "answer": "Privacy protection arising from practical limitations such as memory and record-keeping constraints"
+            },
+            {
+                "question": "How has ICT affected personal information collection?",
+                "answer": "It enables large-scale collection, storage, processing, and retrieval at low cost"
+            },
+            {
+                "question": "According to the lecture, how has surveillance changed with ICT?",
+                "answer": "It has become cheaper, more effective, and more widespread"
+            },
+            {
+                "question": "What does Moore's Law state?",
+                "answer": "The number of transistors on an integrated circuit doubles roughly every 24 months"
+            },
+            {
+                "question": "How does Moore's Law relate to privacy?",
+                "answer": "More powerful and cheaper computing makes privacy harder and more expensive to maintain"
+            },
+            {
+                "question": "What is meant by the commodification of personal information?",
+                "answer": "Personal information is bought, sold, and traded as a commodity"
+            },
+            {
+                "question": "What is a secondary use of personal information?",
+                "answer": "Using data for purposes beyond the original reason it was collected"
+            },
+            {
+                "question": "Give two examples of organizations associated with personal-data commodification.",
+                "answer": "Google, Meta, Clearview AI, ChoicePoint/LexisNexis"
+            },
+            {
+                "question": "How does analog information differ from digital information?",
+                "answer": "Analog information is costly and fragile; digital information is durable and easily copied"
+            },
+            {
+                "question": "Why is online digital information described as unforgiving?",
+                "answer": "It is durable, easily copied, and difficult to remove permanently"
+            },
+            {
+                "question": "How does Locke's theory support a right to privacy?",
+                "answer": "Privacy is viewed as an extension of self-ownership and property rights"
+            },
+            {
+                "question": "What role does informed consent play in the Lockean privacy argument?",
+                "answer": "Others should not access or use personal information without consent"
+            },
+            {
+                "question": "How does Kantian autonomy justify privacy?",
+                "answer": "Privacy protects individuals' ability to make independent decisions"
+            },
+            {
+                "question": "Why can overt observation threaten autonomy?",
+                "answer": "People may alter their behaviour when they know they are being watched"
+            },
+            {
+                "question": "Why can covert observation threaten autonomy?",
+                "answer": "It deceives people about the conditions under which they act"
+            },
+            {
+                "question": "What is the utilitarian argument for privacy regarding surveillance?",
+                "answer": "Surveillance may be unjustified when its harms exceed its benefits"
+            },
+            {
+                "question": "Why might utilitarians support confidentiality in professions?",
+                "answer": "Because disclosure of accurate personal information can cause harm"
+            },
+            {
+                "question": "Why do governments sometimes override privacy rights?",
+                "answer": "To protect law, order, lives, and property"
+            },
+            {
+                "question": "Why is privacy important for democracy?",
+                "answer": "It supports political autonomy, expression, and participation"
+            },
+            {
+                "question": "What is the difference between opt-in and opt-out privacy models?",
+                "answer": "Opt-in requires consent before use; opt-out allows use unless consent is withdrawn"
+            },
+            {
+                "question": "What legislation is mentioned regarding personal information ownership and protection?",
+                "answer": "PIPEDA, GDPR, and the U.S. Fourth Amendment"
+            }
+        ]
+    },
+    {
+        "topic": "Privacy II",
+        "questions": [
+            {
+                "question": "Why can small pieces of data become privacy threats when aggregated?",
+                "answer": "They can create detailed profiles through data mining and profiling"
+            },
+            {
+                "question": "Why has re-identification become easier?",
+                "answer": "Due to large datasets and powerful analytical tools including AI"
+            },
+            {
+                "question": "What risk exists when information is posted online even briefly?",
+                "answer": "It may remain accessible indefinitely"
+            },
+            {
+                "question": "List two ways individuals can help protect their privacy.",
+                "answer": "Careful social media use and privacy settings"
+            },
+            {
+                "question": "Why can't individuals fully protect their own privacy?",
+                "answer": "Much personal information is controlled by organizations and governments"
+            },
+            {
+                "question": "Name three privacy-protection technologies discussed.",
+                "answer": "Ad blockers, VPNs, public-key encryption"
+            },
+            {
+                "question": "What is the free-market view of privacy protection?",
+                "answer": "Consumers should choose privacy levels through voluntary agreements"
+            },
+            {
+                "question": "Why do free-market advocates prefer contracts?",
+                "answer": "They can be specific and enforceable"
+            },
+            {
+                "question": "What is the consumer-protection critique of the free-market approach?",
+                "answer": "Consumers often lack knowledge and bargaining power"
+            },
+            {
+                "question": "Why might informed consent be insufficient?",
+                "answer": "People may not understand data uses or have meaningful choices"
+            },
+            {
+                "question": "What constitutional provision protects against unreasonable searches in the U.S.?",
+                "answer": "The Fourth Amendment"
+            },
+            {
+                "question": "What Canadian Charter provision protects against unreasonable search or seizure?",
+                "answer": "Section 8"
+            },
+            {
+                "question": "What requirement does the Fourth Amendment impose for warrants?",
+                "answer": "Probable cause"
+            },
+            {
+                "question": "How have new technologies challenged traditional privacy protections?",
+                "answer": "They enable remote and non-physical searches"
+            },
+            {
+                "question": "What was the ruling in Olmstead v. United States (1928)?",
+                "answer": "Wiretaps without physical intrusion were not covered by the Fourth Amendment"
+            },
+            {
+                "question": "What principle emerged from Katz v. United States (1967)?",
+                "answer": "The Fourth Amendment protects people, not places"
+            },
+            {
+                "question": "What was the significance of Kyllo v. United States (2001)?",
+                "answer": "Thermal imaging of a home without a warrant was considered a search"
+            },
+            {
+                "question": "What did R v. TELUS Communications Co. (2013) establish?",
+                "answer": "Text messages can have a reasonable expectation of privacy"
+            },
+            {
+                "question": "What did R v. Marakah (2017) establish?",
+                "answer": "Privacy can extend to texts stored on another person's device"
+            },
+            {
+                "question": "What did R. v. Jones (2017) establish?",
+                "answer": "Senders have privacy interests in messages stored by service providers"
+            },
+            {
+                "question": "What was the ruling in R v Fearon (2014)?",
+                "answer": "Certain warrantless cell phone searches during arrest may be permitted"
+            },
+            {
+                "question": "What did R v. Shergill (2019) decide regarding passwords?",
+                "answer": "An accused cannot be compelled to unlock a device or provide a password"
+            },
+            {
+                "question": "Who first articulated a general right to privacy in 1890?",
+                "answer": "Samuel Warren and Louis Brandeis"
+            },
+            {
+                "question": "What rights do individuals have under PIPEDA?",
+                "answer": "Consent, access, correction, security, accuracy, and complaint rights"
+            },
+            {
+                "question": "What is the GDPR?",
+                "answer": "The EU's General Data Protection Regulation"
+            },
+            {
+                "question": "What is the Right to be Forgotten?",
+                "answer": "A right to request de-indexing of certain personal information from search results"
+            },
+            {
+                "question": "What are the seven Fair Information Principles?",
+                "answer": "Notice, data minimization, opt-out, retention limits, accuracy, security, and law-enforcement policies"
+            }
+        ]
+    },
+    {
+        "topic": "Freedom of Expression I",
+        "questions": [
+            {
+                "question": "What is freedom of expression (FoE)?",
+                "answer": "The right to express, access, receive, and impart ideas without censorship or retaliation"
+            },
+            {
+                "question": "How is FoE broader than freedom of speech?",
+                "answer": "It includes receiving and accessing information as well as expressing it"
+            },
+            {
+                "question": "How can computing technologies raise FoE issues?",
+                "answer": "They create content and communication platforms that may be censored or regulated"
+            },
+            {
+                "question": "Give two examples of content that may face expression-related regulation.",
+                "answer": "Video games and pornography"
+            },
+            {
+                "question": "What ethical justification treats FoE as a negative right?",
+                "answer": "Lockean self-ownership and autonomy"
+            },
+            {
+                "question": "What utilitarian thinker is associated with a major defense of FoE?",
+                "answer": "John Stuart Mill"
+            },
+            {
+                "question": "What is Mill's Harm Principle?",
+                "answer": "Power may be exercised over someone only to prevent harm to others"
+            },
+            {
+                "question": "According to Mill, when should individuals be free to choose for themselves?",
+                "answer": "When their actions do not harm others"
+            },
+            {
+                "question": "Why does Mill support broad freedom?",
+                "answer": "It promotes experimentation and improves overall utility"
+            },
+            {
+                "question": "What is the marketplace of ideas?",
+                "answer": "The idea that competition among ideas helps truth emerge"
+            },
+            {
+                "question": "Name three forms of expression Mill believed could be restricted.",
+                "answer": "Incitement, defamation, and falsely shouting fire in a crowded theatre"
+            },
+            {
+                "question": "What challenge arises when defining harm?",
+                "answer": "Determining whether offense, psychological harm, or falsehoods count as harm"
+            },
+            {
+                "question": "What does the First Amendment protect?",
+                "answer": "Speech, press, assembly, petition, religion"
+            },
+            {
+                "question": "Who is restricted by the First Amendment?",
+                "answer": "Government, not private parties"
+            },
+            {
+                "question": "How has the First Amendment expanded alongside technology?",
+                "answer": "To cover print, broadcast, and communication systems"
+            },
+            {
+                "question": "What distinction was created by the Telecommunications Act of 1996?",
+                "answer": "Telecommunications services versus information services"
+            },
+            {
+                "question": "What does Section 230 of the CDA provide?",
+                "answer": "Interactive computer services are generally not treated as publishers of third-party content"
+            },
+            {
+                "question": "What was another major feature of the CDA?",
+                "answer": "Restrictions on obscene online content"
+            },
+            {
+                "question": "What freedom is protected by Section 2(b) of the Charter?",
+                "answer": "Freedom of thought, belief, opinion, and expression"
+            },
+            {
+                "question": "What does Section 1 of the Charter allow?",
+                "answer": "Reasonable limits demonstrably justified in a free and democratic society"
+            },
+            {
+                "question": "What was decided in R v Keegstra (1990)?",
+                "answer": "Restrictions on hate speech can be justified under Section 1"
+            },
+            {
+                "question": "What was decided in R v Butler (1992)?",
+                "answer": "Obscenity can be restricted when it causes community harm"
+            },
+            {
+                "question": "What test emerged from R v Labaye (2005)?",
+                "answer": "Indecency restrictions require interference with autonomy, antisocial predisposition, or physical/psychological harm"
+            }
+        ]
+    }, {
+  "topic": "Freedom of Expression II",
+  "questions": [
+    {
+      "question": "According to John Stuart Mill, under what condition may freedom of expression be restricted?",
+      "answer": "Only when expression is likely to cause harm, interpreted fairly narrowly."
+    },
+    {
+      "question": "How do U.S. courts generally differ from Canadian courts in their approach to freedom of expression?",
+      "answer": "U.S. courts generally provide broader First Amendment protection, while Canadian courts are somewhat more willing to balance free expression against other competing interests."
+    },
+    {
+      "question": "What is the Brandenburg v. Ohio (1969) test for restricting speech?",
+      "answer": "Speech may only be restricted if it is directed to inciting or producing imminent lawless action."
+    },
+    {
+      "question": "What do the U.S. First Amendment and Section 2 of the Canadian Charter primarily limit?",
+      "answer": "The power of governments to restrict freedom of expression."
+    },
+    {
+      "question": "Why does commercial speech receive less protection than political speech?",
+      "answer": "Because it often reaches people without consent, is difficult to avoid, and governments regulate it in the public interest."
+    },
+    {
+      "question": "What is commercial speech?",
+      "answer": "Expression intended primarily to advertise or promote commercial products or services."
+    },
+    {
+      "question": "What is spam?",
+      "answer": "Unsolicited bulk electronic communication that is primarily commercial in nature."
+    },
+    {
+      "question": "Why is spam considered problematic?",
+      "answer": "Because it imposes costs on recipients by consuming their time, attention, and computing resources."
+    },
+    {
+      "question": "Why are spam filters generally not considered violations of freedom of expression?",
+      "answer": "Because freedom of expression does not require others to listen to or receive unwanted speech."
+    },
+    {
+      "question": "What are the two major requirements of the U.S. CAN-SPAM Act?",
+      "answer": "Accurate sender identity/contact information and an opt-out mechanism."
+    },
+    {
+      "question": "What is the key feature of Canada's Anti-Spam Legislation (CASL)?",
+      "answer": "It uses an opt-in model, requiring consent before sending commercial electronic messages."
+    },
+    {
+      "question": "What additional requirement does CASL share with CAN-SPAM?",
+      "answer": "Commercial messages must include accurate sender information and an unsubscribe mechanism."
+    },
+    {
+      "question": "Why do organizations such as WikiLeaks protect the anonymity of whistleblowers?",
+      "answer": "To protect them from retaliation, persecution, or embarrassment."
+    },
+    {
+      "question": "Name two public benefits of anonymity mentioned in the lecture.",
+      "answer": "It supports political freedom, investigative journalism, justice, and the public's right to know."
+    },
+    {
+      "question": "What is one major ethical concern regarding anonymous or pseudonymous users?",
+      "answer": "They may feel less accountable because they have no reputation to protect."
+    },
+    {
+      "question": "How can anonymity undermine Mill's marketplace of ideas?",
+      "answer": "Participants cannot properly evaluate or hold accountable sources that cannot be re-identified."
+    },
+    {
+      "question": "What is meant by 'tiered service' in the net neutrality debate?",
+      "answer": "Charging different prices or providing different bandwidth or priority levels for different internet traffic."
+    },
+    {
+      "question": "What is the property-rights argument against net neutrality?",
+      "answer": "Since ISPs own their networks, they should generally be free to manage and price them as they choose within the law."
+    },
+    {
+      "question": "What is the common-carrier argument in favor of net neutrality?",
+      "answer": "ISPs should transmit all information equally because they often function like monopolies or oligopolies."
+    },
+    {
+      "question": "Define net neutrality.",
+      "answer": "The principle that internet service providers should treat all internet traffic equally, without discriminating based on content, customer, or source."
+    }
+  ]
+}, 
+{
+  "topic": "IP 1",
+  "questions": [
+    {
+      "question": "What are Intellectual Property Rights (IPRs)?",
+      "answer": "Property rights in intangible creations of human intellect rather than their physical forms."
+    },
+    {
+      "question": "What are the four major forms of Intellectual Property Rights discussed in the lecture?",
+      "answer": "Patents, copyright, trademarks, and trade secrets."
+    },
+    {
+      "question": "Why are IPRs important in computing and ICT?",
+      "answer": "They generate licensing and royalty revenue while also creating legal constraints and costs for innovation."
+    },
+    {
+      "question": "What is a common business model for technology startups involving IPRs?",
+      "answer": "Develop a new product, secure IPRs, and sell those rights when the company is acquired."
+    },
+    {
+      "question": "Why can IPRs be viewed as barriers to innovation?",
+      "answer": "Developers must navigate thousands of patent claims, making compliance difficult and expensive."
+    },
+    {
+      "question": "What is a patent troll?",
+      "answer": "A person or company that acquires patents primarily to file infringement lawsuits rather than produce products."
+    },
+    {
+      "question": "How has modern computing made copyright infringement easier?",
+      "answer": "Through data compression, search engines, and peer-to-peer file-sharing technologies."
+    },
+    {
+      "question": "What is a property right?",
+      "answer": "A negative right allowing the owner to control the use of something without interference."
+    },
+    {
+      "question": "How is intellectual property different from physical property?",
+      "answer": "Intellectual property can usually be shared without preventing the original owner from using it."
+    },
+    {
+      "question": "Why are intellectual goods described as non-rivalrous?",
+      "answer": "Because one person's use does not prevent another person from using the same intellectual work."
+    },
+    {
+      "question": "What is a patent?",
+      "answer": "A temporary monopoly granting the inventor exclusive rights to an invention, generally for 20 years."
+    },
+    {
+      "question": "What three requirements must an invention satisfy to receive a patent?",
+      "answer": "It must be new, useful, and non-obvious."
+    },
+    {
+      "question": "Can scientific theories or abstract ideas be patented?",
+      "answer": "No. Only inventions that have been reduced to practice can be patented."
+    },
+    {
+      "question": "What does copyright protect?",
+      "answer": "The expression of ideas, not the ideas themselves."
+    },
+    {
+      "question": "How long does copyright generally last in Canada?",
+      "answer": "The life of the author plus 70 years."
+    },
+    {
+      "question": "What is fair dealing (or fair use)?",
+      "answer": "A legal doctrine allowing limited copying for purposes such as education, criticism, parody, or review."
+    },
+    {
+      "question": "What four factors are considered when determining fair dealing or fair use?",
+      "answer": "Purpose of use, nature of the work, amount used, and effect on the market for the original work."
+    },
+    {
+      "question": "What is the Desert Argument for intellectual property?",
+      "answer": "Creators deserve intellectual property rights because they have earned them through their labor."
+    },
+    {
+      "question": "According to Locke's labor theory, how are property rights acquired?",
+      "answer": "By mixing one's labor with previously unowned resources."
+    },
+    {
+      "question": "What are moral rights commonly associated with the Desert Argument?",
+      "answer": "Rights of attribution, anonymous publication, and preservation of the integrity of a work."
+    },
+    {
+      "question": "What is one criticism of the Desert Argument?",
+      "answer": "Actual IP law often rewards whoever files first or owns the rights rather than the person who performed most of the creative work."
+    },
+    {
+      "question": "What is the Utilitarian Argument for intellectual property?",
+      "answer": "IPRs are justified because they encourage innovation and produce socially valuable outcomes."
+    },
+    {
+      "question": "Why do utilitarians argue patents encourage scientific progress?",
+      "answer": "Because inventors have an incentive to disclose inventions instead of keeping them secret."
+    },
+    {
+      "question": "What incentive do IPRs provide according to utilitarianism?",
+      "answer": "The expectation of financial reward encourages investment in creating new intellectual goods."
+    },
+    {
+      "question": "What activities are commonly described as digital piracy?",
+      "answer": "Copyright infringement, illegal copying, unauthorized file sharing, and patent infringement."
+    },
+    {
+      "question": "Why does the lecture argue that digital piracy is not exactly the same as theft?",
+      "answer": "Because copying digital content does not deprive the original owner of possession or use of the work."
+    },
+    {
+      "question": "What is the main difference between stealing a handbag and downloading a digital file?",
+      "answer": "A stolen handbag is no longer available to its owner, while a copied digital file leaves the original untouched."
+    },
+    {
+      "question": "How does the Desert Argument evaluate digital piracy?",
+      "answer": "It is wrong because it may deprive creators of the rewards they deserve."
+    },
+    {
+      "question": "Why might ordinary file sharing not violate all aspects of creators' moral rights?",
+      "answer": "Because attribution and content integrity are often preserved."
+    },
+    {
+      "question": "What problem do mashups and remix culture create for moral rights?",
+      "answer": "They may obscure attribution or alter the creator's work in unwanted ways."
+    },
+    {
+      "question": "What is Creative Commons licensing intended to accomplish?",
+      "answer": "It allows creators to share their work while retaining selected rights such as attribution."
+    },
+    {
+      "question": "According to the utilitarian view, why can digital piracy reduce the production of content?",
+      "answer": "Because creators may lose revenue and therefore have less incentive to produce new works."
+    },
+    {
+      "question": "Why is estimating the economic harm of digital piracy difficult?",
+      "answer": "Because not every illegal download represents a lost sale, and spending may simply shift elsewhere in the economy."
+    },
+    {
+      "question": "According to the lecture, what has clearly changed because of digital piracy?",
+      "answer": "The business models of music, movie, and software industries."
+    },
+    {
+      "question": "Has the lecture concluded that digital piracy has necessarily reduced the overall amount of creative content?",
+      "answer": "No. It suggests that high-cost productions have declined, but the overall supply of content is less clear."
+    }
+  ]
+}, 
+{
+  "topic": "IP 2",
+  "questions": [
+    {
+      "question": "What is the primary goal of the Pirate Movement?",
+      "answer": "To reform intellectual property laws by reducing copyright restrictions, opposing software patents, and promoting free access to information."
+    },
+    {
+      "question": "What is the difference between Free Software and Open Source Software?",
+      "answer": "Free Software emphasizes user freedoms, while Open Source Software emphasizes collaborative development and practical benefits."
+    },
+    {
+      "question": "What are the four freedoms of Free Software?",
+      "answer": "The freedom to run, study, modify, and redistribute the software."
+    },
+    {
+      "question": "Who founded the GNU Project?",
+      "answer": "Richard Stallman."
+    },
+    {
+      "question": "What is the purpose of the GNU Project?",
+      "answer": "To develop a completely free Unix-like operating system."
+    },
+    {
+      "question": "What is copyleft?",
+      "answer": "A licensing approach that allows software to be freely used and modified, provided derivative works remain under the same license."
+    },
+    {
+      "question": "What is the GNU General Public License (GPL)?",
+      "answer": "A copyleft license requiring modified versions of software to remain freely available under the GPL."
+    },
+    {
+      "question": "What is the philosophical justification for Free Software?",
+      "answer": "Software should be treated as knowledge that everyone can study, improve, and share."
+    },
+    {
+      "question": "What is the main practical argument for Open Source Software?",
+      "answer": "Collaborative development produces more reliable, secure, and innovative software."
+    },
+    {
+      "question": "What was the significance of Sony Corp. v. Universal City Studios (1984)?",
+      "answer": "The Supreme Court ruled that technologies with substantial non-infringing uses are legal even if they can also be used for copyright infringement."
+    },
+    {
+      "question": "Why was the Sony Betamax VCR considered legal?",
+      "answer": "Because it had substantial legitimate uses, including time-shifting television broadcasts."
+    },
+    {
+      "question": "What legal principle emerged from the Sony decision?",
+      "answer": "Manufacturers are generally not liable for infringement if their technology has substantial lawful uses."
+    },
+    {
+      "question": "Why is reverse engineering sometimes considered legally permissible?",
+      "answer": "Because it can promote interoperability, compatibility, research, and innovation."
+    },
+    {
+      "question": "What is reverse engineering?",
+      "answer": "Analyzing an existing product to determine how it works in order to reproduce or improve it."
+    },
+    {
+      "question": "What was Sega Enterprises Ltd. v. Accolade (1992) about?",
+      "answer": "Whether reverse engineering Sega's software to create compatible games constituted fair use."
+    },
+    {
+      "question": "How did the court rule in Sega v. Accolade?",
+      "answer": "The court ruled that reverse engineering for interoperability was fair use."
+    },
+    {
+      "question": "Why was the Sega decision important for software development?",
+      "answer": "It allowed competitors to create compatible software without automatically violating copyright."
+    },
+    {
+      "question": "What is the Digital Millennium Copyright Act (DMCA)?",
+      "answer": "A U.S. law enacted in 1998 that strengthened copyright protections in the digital environment."
+    },
+    {
+      "question": "What is the DMCA's anti-circumvention provision?",
+      "answer": "It prohibits creating, distributing, or using tools that bypass digital rights management (DRM) systems."
+    },
+    {
+      "question": "What is Digital Rights Management (DRM)?",
+      "answer": "Technological measures designed to prevent unauthorized copying or use of digital content."
+    },
+    {
+      "question": "What is the DMCA's safe harbor provision?",
+      "answer": "It limits liability for websites that host user-generated content if they comply with copyright enforcement requirements."
+    },
+    {
+      "question": "What was Napster?",
+      "answer": "A peer-to-peer file-sharing service that allowed users to share music files directly."
+    },
+    {
+      "question": "Did Napster store copyrighted music on its own servers?",
+      "answer": "No. It primarily provided a directory that connected users sharing files."
+    },
+    {
+      "question": "What fair use arguments did Napster make?",
+      "answer": "Users were engaging in personal entertainment, sampling music before purchasing, and the technology had substantial legitimate uses."
+    },
+    {
+      "question": "How did Napster compare itself to Sony?",
+      "answer": "It argued that, like the Betamax, its technology had substantial lawful uses."
+    },
+    {
+      "question": "Why did Napster claim it was protected by the DMCA?",
+      "answer": "It argued that it functioned like a search engine and did not directly host infringing files."
+    },
+    {
+      "question": "What arguments did the Recording Industry Association of America (RIAA) make against Napster?",
+      "answer": "That users copied entire creative works, personal use did not include sharing with thousands of strangers, and Napster harmed music sales."
+    },
+    {
+      "question": "What additional argument did the RIAA make regarding Napster's responsibility?",
+      "answer": "Napster failed to take reasonable steps to prevent copyright infringement despite having the ability to supervise its system."
+    },
+    {
+      "question": "What did the court ultimately rule in A&M Records v. Napster?",
+      "answer": "Napster was liable for contributory and vicarious copyright infringement."
+    },
+    {
+      "question": "What is contributory copyright infringement?",
+      "answer": "Knowingly assisting or encouraging others to commit copyright infringement."
+    },
+    {
+      "question": "What is vicarious copyright infringement?",
+      "answer": "Having the ability to supervise infringing activity while benefiting financially from it."
+    },
+    {
+      "question": "How did the Napster decision affect later peer-to-peer services?",
+      "answer": "Courts generally applied similar reasoning to services such as Grokster, Kazaa, Morpheus, and Gnutella."
+    },
+    {
+      "question": "According to the lecture, under U.S. law when can companies be sued for users' copyright infringement?",
+      "answer": "When they knowingly encourage or permit infringement or fail to take reasonable steps to prevent it."
+    },
+    {
+      "question": "Why is the Sony decision still important after Napster?",
+      "answer": "It protects technologies with substantial legitimate uses while distinguishing them from services that actively facilitate infringement."
+    },
+    {
+      "question": "What ethical tension exists between strong copyright protection and technological innovation?",
+      "answer": "Strong copyright protection encourages creators but can also restrict innovation, competition, interoperability, and consumer freedoms."
+    }
+  ]
+},
+{
+  "topic": "Hacking 1",
+  "questions": [
+    {
+      "question": "How does the lecture define hacking?",
+      "answer": "Intentional, unauthorized access to computer systems."
+    },
+    {
+      "question": "Why is hacking generally considered illegal?",
+      "answer": "Because it is a form of unauthorized access that is analogous to trespassing."
+    },
+    {
+      "question": "How was the term 'hacker' viewed during the first era of hacking (1960s)?",
+      "answer": "As a creative programmer who enjoyed exploring and extending the capabilities of computer systems."
+    },
+    {
+      "question": "What is a 'hack' in the original positive sense?",
+      "answer": "A clever or elegant piece of code or an effective solution to a programming problem."
+    },
+    {
+      "question": "How did the meaning of hacking change during the second era (1970s to mid-1990s)?",
+      "answer": "It came to refer to unauthorized access to computer systems, often for curiosity, prestige, or mischief."
+    },
+    {
+      "question": "What activities became associated with hackers during the second era?",
+      "answer": "Breaking into systems, spreading viruses and worms, and phone phreaking."
+    },
+    {
+      "question": "Why did companies begin hiring hackers?",
+      "answer": "To identify security vulnerabilities and improve computer security."
+    },
+    {
+      "question": "How did hacking evolve during the third era (mid-1990s to present)?",
+      "answer": "It expanded to include large-scale cybercrime, identity theft, ransomware, denial-of-service attacks, and hacktivism."
+    },
+    {
+      "question": "Who was presented as the hacker poster child of the mid-1990s?",
+      "answer": "Kevin Mitnick."
+    },
+    {
+      "question": "Who was presented as the hacker poster child of the 2010s?",
+      "answer": "Aaron Swartz."
+    },
+    {
+      "question": "What organization was presented as a 2020s example of modern cybercrime?",
+      "answer": "REvil (the ransomware cartel)."
+    },
+    {
+      "question": "What is a black hat hacker?",
+      "answer": "A hacker whose actions are malicious, destructive, unethical, or illegal."
+    },
+    {
+      "question": "What is a white hat hacker?",
+      "answer": "A hacker who works with authorization to improve security and identify vulnerabilities."
+    },
+    {
+      "question": "What is a gray hat hacker?",
+      "answer": "A hacker whose actions fall somewhere between white hat and black hat hacking, making them difficult to judge ethically."
+    },
+    {
+      "question": "When is white hat hacking generally considered morally acceptable?",
+      "answer": "When it is done with the consent of the system owner and aims to improve security."
+    },
+    {
+      "question": "Why can 'harmless' hacking still cause harm?",
+      "answer": "Because it consumes resources to investigate, may accidentally damage systems, and still constitutes unauthorized access."
+    },
+    {
+      "question": "Why is hacking often compared to trespassing?",
+      "answer": "Because it involves accessing someone else's property without permission."
+    },
+    {
+      "question": "Can trespassing ever be morally justified according to the lecture?",
+      "answer": "Yes. In exceptional cases where greater moral goods outweigh the violation of property rights."
+    },
+    {
+      "question": "According to the lecture, when might hacking be morally justified?",
+      "answer": "When the benefits produced outweigh the harms caused."
+    },
+    {
+      "question": "What is hacktivism?",
+      "answer": "The use of hacking to advance a political or social cause."
+    },
+    {
+      "question": "What examples of hacktivist organizations were discussed?",
+      "answer": "Anonymous, WikiLeaks, MilwOrm, and LulzSec."
+    },
+    {
+      "question": "Why is hacktivism ethically controversial?",
+      "answer": "Because its political goals must be weighed against the harms it causes."
+    },
+    {
+      "question": "How might some criminals misuse the appearance of hacktivism?",
+      "answer": "They may disguise ordinary criminal activity as political activism."
+    },
+    {
+      "question": "Under what condition might hacktivism resemble ordinary vandalism?",
+      "answer": "When the harms greatly outweigh any political or social benefit."
+    },
+    {
+      "question": "How does the lecture compare some DDoS attacks to civil disobedience?",
+      "answer": "They may function like virtual sit-in protests if used to express political views."
+    },
+    {
+      "question": "According to Rawls, what is civil disobedience?",
+      "answer": "An open, knowing, nonviolent violation of law intended to protest injustice."
+    },
+    {
+      "question": "What five characteristics define civil disobedience in the lecture?",
+      "answer": "It is open, knowing, nonviolent, violates a law, and expresses opposition to an injustice."
+    },
+    {
+      "question": "Why should civil disobedience generally be rare in democratic societies?",
+      "answer": "Because democratic societies provide lawful mechanisms for addressing injustice."
+    },
+    {
+      "question": "Why might anonymous website defacement fail to qualify as civil disobedience?",
+      "answer": "Because civil disobedience requires a clear political purpose and some willingness to accept responsibility."
+    },
+    {
+      "question": "How are governments increasingly using hacking?",
+      "answer": "As tools of foreign policy, espionage, and cyberwarfare."
+    },
+    {
+      "question": "What was Stuxnet?",
+      "answer": "A cyberweapon developed by the United States and Israel to damage Iranian nuclear facilities."
+    },
+    {
+      "question": "Why is cyberwarfare legally controversial?",
+      "answer": "Because there is debate over whether cyberattacks should be considered acts of war under international law."
+    },
+    {
+      "question": "How has the United States stated it may respond to major cyberattacks?",
+      "answer": "By treating some cyberattacks as acts of war that may justify military or cyber responses."
+    },
+    {
+      "question": "Why was the Internet not originally designed with strong security?",
+      "answer": "Because it was created for trusted users who prioritized openness and information sharing."
+    },
+    {
+      "question": "List four factors that contribute to poor computer security.",
+      "answer": "Historical design decisions, system complexity, rapid software development, and economic or human factors."
+    },
+    {
+      "question": "Why does system complexity make security difficult?",
+      "answer": "Complex systems contain more opportunities for vulnerabilities and implementation mistakes."
+    },
+    {
+      "question": "What is Heartbleed an example of?",
+      "answer": "A major security vulnerability resulting from under-resourced software development."
+    },
+    {
+      "question": "Why are Internet of Things (IoT) devices often insecure?",
+      "answer": "Because manufacturers frequently prioritize rapid development and low cost over security."
+    },
+    {
+      "question": "What responsibilities do end users have for computer security?",
+      "answer": "To educate themselves and use tools such as firewalls, antivirus software, and anti-spyware."
+    },
+    {
+      "question": "What responsibilities do businesses have regarding cybersecurity?",
+      "answer": "To implement security measures, monitor systems, and protect users from attacks."
+    },
+    {
+      "question": "What ethical responsibility do computing professionals have?",
+      "answer": "To design systems with security as a primary goal and professional obligation."
+    }
+  ]
+},
+{
+  "topic": "Hacking 2",
+  "questions": [
+    {
+      "question": "According to the lecture, why are modern information systems still vulnerable to attack?",
+      "answer": "Because security was not always a design goal, systems are complex, development is rushed, and security is difficult to achieve."
+    },
+    {
+      "question": "Who shares responsibility for improving cybersecurity?",
+      "answer": "Computing professionals, companies, public administrators, and end users."
+    },
+    {
+      "question": "What does the textbook mean by the statement 'Security is strong and sophisticated'?",
+      "answer": "Security technologies continuously evolve to counter new attacks, making online services like banking and e-commerce possible."
+    },
+    {
+      "question": "What is meant by 'leapfrogging' in cybersecurity?",
+      "answer": "The ongoing cat-and-mouse competition between attackers and defenders as each develops new techniques."
+    },
+    {
+      "question": "Why is 'arms race' considered a less appropriate metaphor than 'leapfrogging'?",
+      "answer": "Because security and attacks evolve through continual adaptation rather than simple escalation."
+    },
+    {
+      "question": "What trade-offs often accompany stronger security?",
+      "answer": "Reduced convenience, usability, efficiency, or user freedom."
+    },
+    {
+      "question": "How did credit card companies improve security over time?",
+      "answer": "By introducing card activation, EMV smart chips, encryption, and AI fraud detection."
+    },
+    {
+      "question": "Why were magnetic stripe credit cards more vulnerable to fraud?",
+      "answer": "Because the data was stored unencrypted and could easily be copied using skimming devices."
+    },
+    {
+      "question": "Why can perfectly secure systems be impractical?",
+      "answer": "Because maximum security often makes systems too inconvenient for everyday use."
+    },
+    {
+      "question": "What is meant by a 'walled garden' operating system?",
+      "answer": "A closed ecosystem that restricts what software users can install or run to improve security."
+    },
+    {
+      "question": "What major cybersecurity incident is used to illustrate the 'weakest link' principle?",
+      "answer": "The Target data breach of 2013."
+    },
+    {
+      "question": "Approximately how many credit card numbers were stolen during the Target breach?",
+      "answer": "About 40 million."
+    },
+    {
+      "question": "Approximately how many customer records were stolen during the Target breach?",
+      "answer": "Over 70 million."
+    },
+    {
+      "question": "How did attackers initially compromise Target's network?",
+      "answer": "Through a phishing email sent to Target's HVAC contractor, Fazio Mechanical."
+    },
+    {
+      "question": "What lesson does the Target breach teach about cybersecurity?",
+      "answer": "The security of a large organization depends on the security of its weakest partner or supplier."
+    },
+    {
+      "question": "Why are small businesses attractive targets for attackers?",
+      "answer": "Because they often lack dedicated security staff while still having access to larger organizations."
+    },
+    {
+      "question": "Why can large corporations still suffer major breaches despite having security departments?",
+      "answer": "Because of complacency, poor security practices, or failures to properly respond to threats."
+    },
+    {
+      "question": "Why do governments create cybersecurity laws?",
+      "answer": "To protect the public when private organizations cannot or will not adequately protect information systems."
+    },
+    {
+      "question": "What is the purpose of the U.S. Computer Fraud and Abuse Act (CFAA)?",
+      "answer": "To make unauthorized access to protected computers a federal crime."
+    },
+    {
+      "question": "What does 'without authorization' mean under the CFAA?",
+      "answer": "Accessing a computer system without permission or exceeding authorized access."
+    },
+    {
+      "question": "What did the USA PATRIOT Act expand with respect to cybersecurity investigations?",
+      "answer": "Government authority to conduct surveillance and monitor suspected hackers."
+    },
+    {
+      "question": "How did the PATRIOT Act broaden the legal definition of 'loss'?",
+      "answer": "It included the costs of responding to attacks, assessing damage, and restoring systems."
+    },
+    {
+      "question": "According to the Canadian Criminal Code, what is 'mischief in relation to computer data'?",
+      "answer": "Destroying, altering, interfering with, or denying lawful access to computer data."
+    },
+    {
+      "question": "Can computer mischief under Canadian law result in life imprisonment?",
+      "answer": "Yes, if the offence endangers life."
+    },
+    {
+      "question": "Why do digital activities create legal challenges across national borders?",
+      "answer": "Because different countries have different laws governing online activities."
+    },
+    {
+      "question": "What principle generally applies to companies operating internationally?",
+      "answer": "They must comply with the laws of every country in which they operate."
+    },
+    {
+      "question": "What legal issue arose in the Yahoo France case?",
+      "answer": "Whether France could require Yahoo's U.S.-based website to comply with French laws prohibiting Nazi memorabilia."
+    },
+    {
+      "question": "Why was Yahoo prosecuted in France?",
+      "answer": "Because French users could access Nazi memorabilia through Yahoo's U.S. auction site."
+    },
+    {
+      "question": "What legal question did the Yahoo case raise about the Internet?",
+      "answer": "Whether one country's laws can apply to online content hosted in another country."
+    },
+    {
+      "question": "What did ElcomSoft develop?",
+      "answer": "Software capable of bypassing Adobe eBook DRM protections."
+    },
+    {
+      "question": "Why was ElcomSoft's software controversial?",
+      "answer": "Because it was legal in Russia but illegal under the U.S. DMCA."
+    },
+    {
+      "question": "Who was Dmitry Sklyarov?",
+      "answer": "The ElcomSoft programmer who was arrested in the United States after presenting research at DEF CON."
+    },
+    {
+      "question": "What ultimately happened to Dmitry Sklyarov?",
+      "answer": "He was allowed to return to Russia and was later acquitted."
+    },
+    {
+      "question": "According to international law, where can someone generally be prosecuted for an illegal act?",
+      "answer": "In the country where the act is illegal and committed, subject to extradition agreements."
+    },
+    {
+      "question": "Why does the global nature of the Internet create tensions with national sovereignty?",
+      "answer": "Because online actions often affect multiple countries with different legal systems."
+    },
+    {
+      "question": "Why might multinational companies adopt the most restrictive global policies?",
+      "answer": "To avoid violating the strictest laws in the countries where they operate."
+    },
+    {
+      "question": "Why can global corporate policies be controversial?",
+      "answer": "Because they may restrict speech or activities that are legal in more liberal countries."
+    },
+    {
+      "question": "What modern example of cross-border legal conflict is discussed at the end of the lecture?",
+      "answer": "Google and the European Union's 'Right to be Forgotten.'"
+    },
+    {
+      "question": "Why is the EU's Right to be Forgotten controversial internationally?",
+      "answer": "Because it may require companies to remove information globally, raising concerns about legal overreach and free expression."
+    },
+    {
+      "question": "What overarching lesson does Hacking II emphasize?",
+      "answer": "Cybersecurity requires balancing security, usability, law, ethics, and international cooperation in an increasingly interconnected world."
+    }
+  ]
+}
+]
