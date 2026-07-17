@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>PHIL 232 Flashcards</title>
+
+</head>
+<body>
+    <main class="app">
+        <div class="toolbar">
+            <div class="group">
+                <button id="prevBtn">◀ Prev</button>
+                <button id="nextBtn">Next ▶</button>
+                <button id="flipBtn" class="primary">Flip</button>
+            </div>
+
+            <div class="group">
+                <select id="topicSelect"></select>
+                <span id="status" class="status">Loading…</span>
+            </div>
+        </div>
+
+        <section class="card-wrap">
+            <article id="card" class="card" aria-live="polite">
+                <div class="face question">
+                    <div class="label">Question</div>
+                    <div id="questionText" class="content"></div>
+                    <div id="questionTopic" class="topic"></div>
+                </div>
+                <div class="face answer">
+                    <div class="label">Answer</div>
+                    <div id="answerText" class="content"></div>
+                    <div id="answerTopic" class="topic"></div>
+                </div>
+            </article>
+        </section>
+
+        <div class="hint">Click card or press Space to flip. Arrow keys navigate.</div>
+        <div id="errorBox" class="error"></div>
+    </main>
+</body>
+</html>
