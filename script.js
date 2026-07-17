@@ -1,4 +1,3 @@
-
 const state = {
     all: [],
     filtered: [],
@@ -37,17 +36,30 @@ function normalizeQuestions(raw) {
 
     if (!Array.isArray(raw)) return out;
 
+    let topicOrder = 0;
+
     for (const group of raw) {
         const topic = group?.topic || group?.category || "General";
         const questions = Array.isArray(group?.questions) ? group.questions : [];
+        let questionOrder = 0;
 
         for (const item of questions) {
             const question = item?.question ?? item?.q ?? "";
             const answer = item?.answer ?? item?.a ?? "";
+
             if (question && answer) {
-                out.push({ question, answer, topic });
+                out.push({
+                    question,
+                    answer,
+                    topic,
+                    topicOrder,
+                    questionOrder
+                });
+                questionOrder++;
             }
         }
+
+        topicOrder++;
     }
 
     return out;
@@ -55,6 +67,13 @@ function normalizeQuestions(raw) {
 
 function setQuestions(cards) {
     if (!cards.length) throw new Error("No valid question/answer pairs found.");
+
+    // Keep cards grouped by topic, then by question order within that topic.
+    cards.sort((a, b) => {
+        if (a.topicOrder !== b.topicOrder) return a.topicOrder - b.topicOrder;
+        return a.questionOrder - b.questionOrder;
+    });
+
     state.all = cards;
     state.topics = ["All Topics", ...new Set(cards.map(c => c.topic || "General"))];
     state.topic = "All Topics";
@@ -83,6 +102,7 @@ function applyFilter(topic) {
     state.index = 0;
     state.flipped = false;
     render();
+    el.card.focus();
 }
 
 function render() {
@@ -155,6 +175,12 @@ el.prevBtn.addEventListener("click", prevCard);
 el.topicSelect.addEventListener("change", () => applyFilter(el.topicSelect.value));
 
 document.addEventListener("keydown", (e) => {
+    const tag = e.target?.tagName?.toLowerCase();
+
+    if (tag === "select" || tag === "input" || tag === "textarea" || e.target?.isContentEditable) {
+        return;
+    }
+
     if (e.code === "Space") {
         e.preventDefault();
         flipCard();
